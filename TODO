@@ -16,6 +16,10 @@ with the ronn(1) command (app-text/rong-ng) in Gentoo Linux.
 [1] dblookup.1
 [2] mkdb.1 (a symlink to the above)
 
+* MODS
+** No Args
+   dblookp and mkdb without dbname should revert to calling locate and dbupdate
+
 ** Create test cases for the use cases in the manpage.
 
 
